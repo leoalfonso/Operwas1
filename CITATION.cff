@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use Operwas in your research, please cite this software."
+title: "Operwas"
+type: software
+authors:
+  - given-names: Leonardo
+    family-names: Alfonso
+  - given-names: Maria
+    family-names: "Wünsch de Alvarenga"
+  - given-names: "Maria Alice"
+    family-names: "Ferreira Borges"
+  - given-names: Gerald
+    family-names: "Abak Odur"
+  - given-names: Hossein
+    family-names: Tavakoligargari
+  - given-names: Alessia
+    family-names: "Matanó"
+  - given-names: Peter
+    family-names: Steen
+    name-particle: "van der"
+repository-code: "https://github.com/leoalfonso/Operwas1"
+abstract: >-
+  Operwas is a GIS-based multiobjective optimisation tool for regional
+  wastewater management planning, including treatment plant siting,
+  wastewater pumping, sewer network costing and fit-for-purpose treated-water
+  reuse. The repository includes a reproducible synthetic case study and
+  decision-support tools for analysing alternative infrastructure configurations.
+keywords:
+  - wastewater management
+  - multiobjective optimisation
+  - decentralised wastewater treatment
+  - water reuse
+  - hydroinformatics
+  - GIS
+  - decision support

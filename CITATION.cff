@@ -16,8 +16,7 @@ authors:
   - given-names: Alessia
     family-names: "Matanó"
   - given-names: Peter
-    family-names: Steen
-    name-particle: "van der"
+    family-names: van der Steen
 repository-code: "https://github.com/leoalfonso/Operwas1"
 abstract: >-
   Operwas is a GIS-based multiobjective optimisation tool for regional

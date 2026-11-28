@@ -4,6 +4,42 @@
 
 Operwas is a GIS-based research tool for exploring regional, decentralised wastewater collection, treatment and treated-water reuse alternatives. It searches combinations of candidate treatment plants (TPs) and, when enabled, pumping stations (PSs) and their destinations. Gravity drainage and feasible pumped connections define the candidate network. A multiobjective NSGA-II search maximises (1) the fraction of catchment population served by TPs and (2) the ratio of discounted benefits to discounted costs (B/C). The observed Pareto front represents non-dominated alternatives among evaluated solutions, not proof of global optimality. The compromise is the front point nearest the ideal after within-front objective range normalisation; it is not a stakeholder preference or an engineering recommendation.
 
+## Authors and research contributions
+
+Operwas is a collaboratively developed research software platform resulting from several years of methodological research, software development and integration. Its origins lie in the KidronNar project, which provided the foundation for the initial GIS-based wastewater management optimisation framework. The software builds on master's research conducted at IHE Delft Institute for Water Education (the Netherlands) and the University of Naples Federico II (Italy).
+
+The authors of Operwas, in author order, and their principal contributions are:
+
+| Author | Research contribution |
+|---|---|
+| **Leonardo Alfonso** | Scientific direction, methodological development, software integration and validation. |
+| **Maria Wünsch de Alvarenga** | Regional-scale multiobjective optimisation and incorporation of energy consumption and wastewater reuse considerations. |
+| **Maria Alice Ferreira Borges** | Computational performance improvements and integration of wastewater pumping station locations and connections (Module 2). |
+| **Gerald Abak Odur** | Fit-for-purpose wastewater treatment technology selection, treatment technology knowledge base and treatment-train synthesis (Module 4). |
+| **Hossein Tavakoligargari** | Hydraulic modelling-based sewer network design and improved cost estimation using SWMM (Module 3). |
+| **Alessia Matanó** | Foundational GIS-based optimisation framework for centralised and decentralised wastewater treatment and reuse systems. |
+| **Peter van der Steen** | Leadership of the KidronNar project, which provided the foundation for the initial development of Operwas. |
+
+### Related master's theses
+
+The following theses document foundational and methodological contributions to Operwas. Users are encouraged to cite the relevant thesis when drawing on its particular methodology, in addition to citing the software itself.
+
+1. Wünsch de Alvarenga, M. (2019). *Optimisation Tool for Integrated Management of Wastewater Treatment: Introducing the Energy Factor in an Analysis of Decentralised Reuse Systems*. MSc thesis, IHE Delft Institute for Water Education, Delft, the Netherlands.
+2. Ferreira Borges, M. A. (2023). *Optimisation Tool for Integrated Management of Wastewater Treatment: Introducing the Pumping Station Variable in an Analysis of Decentralised Reuse Systems*. MSc thesis, IHE Delft Institute for Water Education, Delft, the Netherlands. Thesis identifier UWS-SE.23-06.
+3. Abak Odur, G. (2023). *Optimization Tool for Integrated Management of Wastewater Treatment: Introduction of Fit-for-Purpose Wastewater Treatment Technologies in the Analysis of (De)Centralised Reuse Systems*. MSc thesis, IHE Delft Institute for Water Education, Delft, the Netherlands. Thesis identifier UWS-SE.23-08.
+4. Tavakoligargari, H. (2023). *Methodology for Improved Cost Estimation of Wastewater Network Layouts Based on Hydraulic Modelling: An Improvement for the Operwas Tool for (de)Centralised Wastewater Systems Design*. MSc thesis, IHE Delft Institute for Water Education, Delft, the Netherlands. Thesis identifier WSD.23-971775.
+5. Matanó, A. (2017). *Framework to Identify Optimal Configurations of (De)Centralised Wastewater Systems, in Abu Dis, West Bank*. Master's thesis, University of Naples Federico II, Italy. Academic year 2016/2017.
+
+The thesis documents themselves are not distributed with this repository. The current software incorporates subsequent methodological development, integration and validation.
+
+## How to cite
+
+If you use Operwas in your research, please cite the software using the metadata in [CITATION.cff](CITATION.cff) or GitHub's **Cite this repository** feature.
+
+Alfonso, L., Wünsch de Alvarenga, M., Ferreira Borges, M. A., Abak Odur, G., Tavakoligargari, H., Matanó, A., & van der Steen, P. *Operwas* [Computer software]. <https://github.com/leoalfonso/Operwas1>
+
+When a version-specific DOI becomes available, cite the archived release used in your research.
+
 ## Quick start
 
 Install Miniforge or Conda, then open a terminal in the repository root:
@@ -51,12 +87,13 @@ The example is fictional: a 3 km × 3 km area, 100 × 100 cells at 30 m, 15,000 
 | Refined sewer costs | Module 3 candidate-ID lookup CSV; 129 combinations |
 | Treatment technology information | Module 4 JSON knowledge base |
 
-For another area, replace the primary inputs and regenerate the dependent tables and pumping geometry; use consistent projected coordinates and candidate IDs. The present GIS/economic code assumes four town categories. The synthetic scenario runner is intentionally case-specific; adaptation to other cases requires checking configuration, schemas and economics. See [the data dictionary](examples/synthetic_case/README.md).
+For another area, replace the primary inputs and regenerate the dependent tables and pumping geometry; use consistent projected coordinates and candidate IDs. The present GIS/economic code assumes four town categories. The synthetic scenario runner is intentionally case-specific; adaptation to other cases requires checking configuration, schemas and economics. See [the data dictionary](examples/synthetic_case/DATA_DICTIONARY.md).
 
 ## Repository structure
 
 ```text
 README.md
+ CITATION.cff                software citation metadata
  environment.yml
  run_case.py
  src/
@@ -112,8 +149,12 @@ All three solution-selection figures share the same 12-decimal distinct-front se
 
 ## Reproducibility and limitations
 
-The six bundled reference histories contain 10,000 evaluations each (60,000 total), generated with the prepared synthetic databases. Replay reproduces the four decision-support output types without re-running NSGA-II. Module 1 generator execution and Module 3 hydraulic simulations were confirmed by the repository owner; independent GIS regeneration and hydraulic simulation have not been repeated for this release. The complete set of 333 prepared subnetworks and 14 initial SWMM input examples is retained for structural verification and regeneration. The reference lookup is not a substitute for hydraulic design or engineering verification. The supplied synthetic coordinates do not identify actual case-study sites. See the [case README](examples/synthetic_case/README.md) for regeneration procedures, provenance and caveats.
+The six bundled reference histories contain 10,000 evaluations each (60,000 total), generated with the prepared synthetic databases. Replay reproduces the four decision-support output types without re-running NSGA-II. The repository owner has also confirmed successful new optimisation runs in the Windows Operwas environment. Module 1 generator execution and Module 3 hydraulic simulations were confirmed by the repository owner; independent GIS regeneration and hydraulic simulation have not been repeated for this release. The complete set of 333 prepared subnetworks and 14 initial SWMM input examples is retained for structural verification and regeneration. The reference lookup is not a substitute for hydraulic design or engineering verification. The supplied synthetic coordinates do not identify actual case-study sites. See the [case README](examples/synthetic_case/README.md) for regeneration procedures, provenance and caveats.
 
-## Rights and citation
+## Licensing and third-party materials
 
-No licence has been assigned to this package. The repository owner must confirm software ownership and contributor permissions, third-party source attribution, and permission to redistribute the treatment-technology knowledge base and any externally derived coefficients before public distribution. A licence and formal citation metadata should be added only after that review. The knowledge base is retained here for owner review and reproducibility; its inclusion is not a grant of redistribution rights. Do not publish the package publicly until those questions are resolved.
+Software and data reuse is subject to the applicable licence notices and third-party terms. See the repository's licence file when available. The treatment-technology knowledge base and externally derived coefficients may be subject to separate redistribution conditions. Inclusion in the repository does not itself grant additional rights over third-party materials. Public distribution requires confirmation of contributor and institutional permissions and the applicable third-party rights.
+
+## Community and contributions
+
+Operwas is intended to support collaborative research and development in regional wastewater management, decentralised treatment and water reuse. Suggestions for improvements, reproducible case studies, methodological extensions and documentation are welcome. Use the repository's issue tracker, when enabled, to report bugs or propose enhancements. Please include the software version, environment, scenario settings and steps to reproduce any reported issue, and do not submit confidential or restricted case-study data.

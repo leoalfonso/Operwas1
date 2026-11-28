@@ -1,0 +1,71 @@
+parameter,excel_row_1_based,excel_column_1_based,cell,value_type
+num_locations,3,5,E3,numeric
+total_population,4,5,E4,numeric
+population_catchment,4,5,E4,numeric
+water_consumption,5,5,E5,list of numbers as text
+losses_infiltration,6,5,E6,numeric
+coef_peak,7,5,E7,numeric
+inhabit_per_household,8,5,E8,numeric
+losses_distribution,9,5,E9,list of numbers as text
+losses_transmission,10,5,E10,list of numbers as text
+collection_efficiency,11,5,E11,list of numbers as text
+urb_irrig_use_coef,12,5,E12,numeric
+area_usage_cas,14,5,E14,numeric
+area_usage_mbr,15,5,E15,numeric
+irr_oper_agr,16,5,E16,numeric
+irr_oper_urb,17,5,E17,numeric
+nr_reuse_options,18,5,E18,numeric
+no_data_value_land_price,19,5,E19,numeric
+no_data_value_loc_index,20,5,E20,numeric
+ww_treatment_after_discharge,21,5,E21,numeric
+known_flow_cas_1,23,5,E23,numeric
+known_flow_cas_2,24,5,E24,numeric
+known_inv_cost_cas_1,25,5,E25,numeric
+known_inv_cost_cas_2,26,5,E26,numeric
+known_oem_cost_cas_1,27,5,E27,numeric
+known_oem_cost_cas_2,28,5,E28,numeric
+known_flow_mbr_1,30,5,E30,numeric
+known_flow_mbr_2,31,5,E31,numeric
+known_inv_cost_mbr_1,32,5,E32,numeric
+known_inv_cost_mbr_2,33,5,E33,numeric
+known_oem_cost_mbr_1,34,5,E34,numeric
+known_oem_cost_mbr_2,35,5,E35,numeric
+fee_connection,37,5,E37,numeric
+fee_sanitary,38,5,E38,list of numbers as text
+tariff,40,5,E40,list of numbers as text
+tariff_reclaimed,41,5,E41,list of numbers as text
+Pw,43,5,E43,list of numbers as text
+hRan,44,5,E44,list of numbers as text
+known_reservoir_volume_1,46,5,E46,numeric
+known_reservoir_volume_2,47,5,E47,numeric
+known_inv_cost_reservoir_1,48,5,E48,numeric
+known_inv_cost_reservoir_2,49,5,E49,numeric
+portion_s1,51,5,E51,list of numbers as text
+portion_s2,52,5,E52,list of numbers as text
+portion_s3,53,5,E53,list of numbers as text
+c_prod_s1,54,5,E54,list of numbers as text
+c_prod_s2,55,5,E55,list of numbers as text
+c_prod_s3,56,5,E56,list of numbers as text
+c_tran_s1,57,5,E57,list of numbers as text
+c_tran_s2,58,5,E58,list of numbers as text
+c_tran_s3,59,5,E59,list of numbers as text
+c_tran_adm,60,5,E60,list of numbers as text
+c_dist_staff,61,5,E61,list of numbers as text
+c_dist_energy,62,5,E62,list of numbers as text
+c_dist_adm,63,5,E63,list of numbers as text
+c_source_substitute,64,5,E64,list of numbers as text
+max_slope_area,66,5,E66,numeric
+diameter,67,5,E67,numeric
+f,68,5,E68,numeric
+h_suction,69,5,E69,numeric
+h_outlet,70,5,E70,numeric
+local_losses_coef,71,5,E71,numeric
+h_reservoir,72,5,E72,numeric
+density,73,5,E73,numeric
+pump_operation_time,74,5,E74,numeric
+price_average_kwh,75,5,E75,numeric
+fixed_cost,76,5,E76,numeric
+tax_percent,77,5,E77,numeric
+discount_rate,79,5,E79,numeric
+no_of_years,80,5,E80,numeric
+exchange_rate,85,5,E85,numeric

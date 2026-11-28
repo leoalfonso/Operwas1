@@ -1,0 +1,44 @@
+{
+  "description": "Six comparative optimisation configurations for the synthetic case.",
+  "synthetic": true,
+  "default_population_size": 10,
+  "default_generations": 10,
+  "scenario_definitions": {
+    "A0": {
+      "planning_option": "no_pumping",
+      "module2_pumping": false,
+      "module3_sewer_refinement": false,
+      "module4_treatment_refinement": false
+    },
+    "A1": {
+      "planning_option": "no_pumping",
+      "module2_pumping": false,
+      "module3_sewer_refinement": true,
+      "module4_treatment_refinement": false
+    },
+    "A2": {
+      "planning_option": "no_pumping",
+      "module2_pumping": false,
+      "module3_sewer_refinement": true,
+      "module4_treatment_refinement": true
+    },
+    "B0": {
+      "planning_option": "genetic_pumping",
+      "module2_pumping": true,
+      "module3_sewer_refinement": false,
+      "module4_treatment_refinement": false
+    },
+    "B1": {
+      "planning_option": "genetic_pumping",
+      "module2_pumping": true,
+      "module3_sewer_refinement": true,
+      "module4_treatment_refinement": false
+    },
+    "B2": {
+      "planning_option": "genetic_pumping",
+      "module2_pumping": true,
+      "module3_sewer_refinement": true,
+      "module4_treatment_refinement": true
+    }
+  }
+}

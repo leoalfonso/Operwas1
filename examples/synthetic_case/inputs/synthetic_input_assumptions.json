@@ -1,0 +1,347 @@
+{
+  "num_locations": {
+    "value": 4,
+    "units": "zones",
+    "excel_row_0based": 2
+  },
+  "total_population": {
+    "value": 15000,
+    "units": "inhabitants",
+    "excel_row_0based": 3
+  },
+  "water_consumption": {
+    "value": "[0.1, 0.1, 0.1, 0.1]",
+    "units": "m3/day/person",
+    "excel_row_0based": 4
+  },
+  "losses_infiltration": {
+    "value": 0.1,
+    "units": "fraction",
+    "excel_row_0based": 5
+  },
+  "coef_peak": {
+    "value": 2.4,
+    "units": "ratio",
+    "excel_row_0based": 6
+  },
+  "inhabit_per_household": {
+    "value": 4,
+    "units": "persons/household",
+    "excel_row_0based": 7
+  },
+  "losses_distribution": {
+    "value": "[0.15, 0.15, 0.15, 0.15]",
+    "units": "fraction",
+    "excel_row_0based": 8
+  },
+  "losses_transmission": {
+    "value": "[0.1, 0.1, 0.1, 0.1]",
+    "units": "fraction",
+    "excel_row_0based": 9
+  },
+  "collection_efficiency": {
+    "value": "[0.85, 0.85, 0.85, 0.85]",
+    "units": "fraction",
+    "excel_row_0based": 10
+  },
+  "urb_irrig_use_coef": {
+    "value": 0.07,
+    "units": "fraction",
+    "excel_row_0based": 11
+  },
+  "area_usage_cas": {
+    "value": 1.1,
+    "units": "m2 per (m3/day)",
+    "excel_row_0based": 13
+  },
+  "area_usage_mbr": {
+    "value": 0.6,
+    "units": "m2 per (m3/day)",
+    "excel_row_0based": 14
+  },
+  "irr_oper_agr": {
+    "value": 0.004,
+    "units": "m3/day/m2",
+    "excel_row_0based": 15
+  },
+  "irr_oper_urb": {
+    "value": 0.003,
+    "units": "m3/day/m2",
+    "excel_row_0based": 16
+  },
+  "nr_reuse_options": {
+    "value": 3,
+    "units": "classes",
+    "excel_row_0based": 17
+  },
+  "no_data_value_land_price": {
+    "value": 42,
+    "units": "synthetic currency/m2",
+    "excel_row_0based": 18
+  },
+  "no_data_value_loc_index": {
+    "value": 3,
+    "units": "zone index",
+    "excel_row_0based": 19
+  },
+  "ww_treatment_after_discharge": {
+    "value": 0.5,
+    "units": "synthetic currency/m3",
+    "excel_row_0based": 20
+  },
+  "known_flow_cas_1": {
+    "value": 150,
+    "units": "m3/day",
+    "excel_row_0based": 22
+  },
+  "known_flow_cas_2": {
+    "value": 2000,
+    "units": "m3/day",
+    "excel_row_0based": 23
+  },
+  "known_inv_cost_cas_1": {
+    "value": 300000,
+    "units": "currency",
+    "excel_row_0based": 24
+  },
+  "known_inv_cost_cas_2": {
+    "value": 2500000,
+    "units": "currency",
+    "excel_row_0based": 25
+  },
+  "known_oem_cost_cas_1": {
+    "value": 18000,
+    "units": "currency/year",
+    "excel_row_0based": 26
+  },
+  "known_oem_cost_cas_2": {
+    "value": 160000,
+    "units": "currency/year",
+    "excel_row_0based": 27
+  },
+  "known_flow_mbr_1": {
+    "value": 150,
+    "units": "m3/day",
+    "excel_row_0based": 29
+  },
+  "known_flow_mbr_2": {
+    "value": 2000,
+    "units": "m3/day",
+    "excel_row_0based": 30
+  },
+  "known_inv_cost_mbr_1": {
+    "value": 500000,
+    "units": "currency",
+    "excel_row_0based": 31
+  },
+  "known_inv_cost_mbr_2": {
+    "value": 3500000,
+    "units": "currency",
+    "excel_row_0based": 32
+  },
+  "known_oem_cost_mbr_1": {
+    "value": 26000,
+    "units": "currency/year",
+    "excel_row_0based": 33
+  },
+  "known_oem_cost_mbr_2": {
+    "value": 240000,
+    "units": "currency/year",
+    "excel_row_0based": 34
+  },
+  "fee_connection": {
+    "value": 300,
+    "units": "currency/household",
+    "excel_row_0based": 36
+  },
+  "fee_sanitary": {
+    "value": "[0.75, 0.75, 0.75, 0.75]",
+    "units": "currency/m3",
+    "excel_row_0based": 37
+  },
+  "tariff": {
+    "value": "[2.0, 2.0, 2.0, 2.0]",
+    "units": "currency/m3",
+    "excel_row_0based": 39
+  },
+  "tariff_reclaimed": {
+    "value": "[0.95, 0.95, 0.95, 0.95]",
+    "units": "currency/m3",
+    "excel_row_0based": 40
+  },
+  "Pw": {
+    "value": "[80, 100, 125, 160, 200, 250, 300, 360]",
+    "units": "currency/m",
+    "excel_row_0based": 42
+  },
+  "hRan": {
+    "value": "[50, 150, 400, 700, 1000, 1500, 2200]",
+    "units": "m",
+    "excel_row_0based": 43
+  },
+  "known_reservoir_volume_1": {
+    "value": 100,
+    "units": "m3",
+    "excel_row_0based": 45
+  },
+  "known_reservoir_volume_2": {
+    "value": 1000,
+    "units": "m3",
+    "excel_row_0based": 46
+  },
+  "known_inv_cost_reservoir_1": {
+    "value": 50000,
+    "units": "currency",
+    "excel_row_0based": 47
+  },
+  "known_inv_cost_reservoir_2": {
+    "value": 360000,
+    "units": "currency",
+    "excel_row_0based": 48
+  },
+  "portion_s1": {
+    "value": "[50, 50, 50, 50]",
+    "units": "percent",
+    "excel_row_0based": 50
+  },
+  "portion_s2": {
+    "value": "[30, 30, 30, 30]",
+    "units": "percent",
+    "excel_row_0based": 51
+  },
+  "portion_s3": {
+    "value": "[20, 20, 20, 20]",
+    "units": "percent",
+    "excel_row_0based": 52
+  },
+  "c_prod_s1": {
+    "value": "[0.5, 0.5, 0.5, 0.5]",
+    "units": "currency/m3",
+    "excel_row_0based": 53
+  },
+  "c_prod_s2": {
+    "value": "[1.0, 1.0, 1.0, 1.0]",
+    "units": "currency/m3",
+    "excel_row_0based": 54
+  },
+  "c_prod_s3": {
+    "value": "[1.5, 1.5, 1.5, 1.5]",
+    "units": "currency/m3",
+    "excel_row_0based": 55
+  },
+  "c_tran_s1": {
+    "value": "[0.15, 0.15, 0.15, 0.15]",
+    "units": "currency/m3",
+    "excel_row_0based": 56
+  },
+  "c_tran_s2": {
+    "value": "[0.25, 0.25, 0.25, 0.25]",
+    "units": "currency/m3",
+    "excel_row_0based": 57
+  },
+  "c_tran_s3": {
+    "value": "[0.35, 0.35, 0.35, 0.35]",
+    "units": "currency/m3",
+    "excel_row_0based": 58
+  },
+  "c_tran_adm": {
+    "value": "[0.1, 0.1, 0.1, 0.1]",
+    "units": "currency/m3",
+    "excel_row_0based": 59
+  },
+  "c_dist_staff": {
+    "value": "[0.1, 0.1, 0.1, 0.1]",
+    "units": "currency/m3",
+    "excel_row_0based": 60
+  },
+  "c_dist_energy": {
+    "value": "[0.12, 0.12, 0.12, 0.12]",
+    "units": "currency/m3",
+    "excel_row_0based": 61
+  },
+  "c_dist_adm": {
+    "value": "[0.1, 0.1, 0.1, 0.1]",
+    "units": "currency/m3",
+    "excel_row_0based": 62
+  },
+  "c_source_substitute": {
+    "value": "[1.0, 1.0, 1.0, 1.0]",
+    "units": "currency/m3",
+    "excel_row_0based": 63
+  },
+  "max_slope_area": {
+    "value": 0.2,
+    "units": "unitless",
+    "excel_row_0based": 65
+  },
+  "diameter": {
+    "value": 0.15,
+    "units": "m",
+    "excel_row_0based": 66
+  },
+  "f": {
+    "value": 0.03,
+    "units": "Darcy friction factor",
+    "excel_row_0based": 67
+  },
+  "h_suction": {
+    "value": 2.0,
+    "units": "m",
+    "excel_row_0based": 68
+  },
+  "h_outlet": {
+    "value": 2.0,
+    "units": "m",
+    "excel_row_0based": 69
+  },
+  "local_losses_coef": {
+    "value": 1.0,
+    "units": "dimensionless",
+    "excel_row_0based": 70
+  },
+  "h_reservoir": {
+    "value": 4.0,
+    "units": "m",
+    "excel_row_0based": 71
+  },
+  "density": {
+    "value": 1000,
+    "units": "kg/m3",
+    "excel_row_0based": 72
+  },
+  "pump_operation_time": {
+    "value": 20,
+    "units": "h/day",
+    "excel_row_0based": 73
+  },
+  "price_average_kwh": {
+    "value": 0.15,
+    "units": "currency/kWh",
+    "excel_row_0based": 74
+  },
+  "fixed_cost": {
+    "value": 10000,
+    "units": "currency",
+    "excel_row_0based": 75
+  },
+  "tax_percent": {
+    "value": 0.05,
+    "units": "fraction",
+    "excel_row_0based": 76
+  },
+  "discount_rate": {
+    "value": 0.05,
+    "units": "fraction",
+    "excel_row_0based": 78
+  },
+  "no_of_years": {
+    "value": 20,
+    "units": "years",
+    "excel_row_0based": 79
+  },
+  "exchange_rate": {
+    "value": 1.0,
+    "units": "synthetic/local",
+    "excel_row_0based": 84
+  }
+}

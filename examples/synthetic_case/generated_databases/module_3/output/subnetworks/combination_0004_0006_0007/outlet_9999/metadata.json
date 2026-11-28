@@ -1,0 +1,19 @@
+{
+  "wwtp_indices": [
+    4,
+    6,
+    7
+  ],
+  "all_selected_outlets": [
+    "4471",
+    "5769",
+    "9999"
+  ],
+  "selected_outlet": "9999",
+  "n_pipes": 745,
+  "n_manholes": 746,
+  "default_diameter_mm": 200.0,
+  "network_path": "inputs/river_network.shp",
+  "wwtp_path": "inputs/candidates.shp",
+  "dem_path": "inputs/DEM_filled.tif"
+}

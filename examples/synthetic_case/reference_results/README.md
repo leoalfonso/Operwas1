@@ -1,0 +1,3 @@
+# Reference optimisation histories
+
+Six NSGA-II experiments, each with 100 individuals and 100 generations (10,000 objective evaluations), are supplied. The reference manifest records individual seeds, scenario settings and sewer lookup SHA-256. `results_total_reference.csv` holds every chronological objective evaluation and cost components; `solutions_reference.csv` holds decisions keyed by evaluation ID. No final-generation-only archive is needed for plotting. Use the notebook to recreate the four standard figures and associated CSVs. Monetary headers using ILS denote SCU here. Reference results demonstrate observed trade-offs, not globally optimal or hydraulically certified designs.

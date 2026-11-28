@@ -1,0 +1,83 @@
+{
+  "dataset": "Operwas synthetic case",
+  "seed": 20261126,
+  "n_evaluations_per_scenario": 10000,
+  "scenarios": {
+    "A0": {
+      "mode": "no_pumping",
+      "seed": 20261126,
+      "planned_evaluations": 10000,
+      "module3": false,
+      "module4": false,
+      "pumping": false,
+      "onsite_overrides": {
+        "onsite_construct_cost_ils_unit": 2550,
+        "onsite_empty_cost_ils": 450
+      }
+    },
+    "A1": {
+      "mode": "no_pumping",
+      "seed": 20261127,
+      "planned_evaluations": 10000,
+      "module3": true,
+      "module4": false,
+      "pumping": false,
+      "onsite_overrides": {
+        "onsite_construct_cost_ils_unit": 2550,
+        "onsite_empty_cost_ils": 450
+      }
+    },
+    "A2": {
+      "mode": "no_pumping",
+      "seed": 20261128,
+      "planned_evaluations": 10000,
+      "module3": true,
+      "module4": true,
+      "pumping": false,
+      "onsite_overrides": {
+        "onsite_construct_cost_ils_unit": 2550,
+        "onsite_empty_cost_ils": 450
+      }
+    },
+    "B0": {
+      "mode": "genetic_pumping",
+      "seed": 20261129,
+      "planned_evaluations": 10000,
+      "module3": false,
+      "module4": false,
+      "pumping": true,
+      "onsite_overrides": {
+        "onsite_construct_cost_ils_unit": 2550,
+        "onsite_empty_cost_ils": 450
+      }
+    },
+    "B1": {
+      "mode": "genetic_pumping",
+      "seed": 20261130,
+      "planned_evaluations": 10000,
+      "module3": true,
+      "module4": false,
+      "pumping": true,
+      "onsite_overrides": {
+        "onsite_construct_cost_ils_unit": 2550,
+        "onsite_empty_cost_ils": 450
+      }
+    },
+    "B2": {
+      "mode": "genetic_pumping",
+      "seed": 20261131,
+      "planned_evaluations": 10000,
+      "module3": true,
+      "module4": true,
+      "pumping": true,
+      "onsite_overrides": {
+        "onsite_construct_cost_ils_unit": 2550,
+        "onsite_empty_cost_ils": 450
+      }
+    }
+  },
+  "sewer_db_sha256": "ba328ceecbd2839968e3b10fe7f0404a8bd61eac6fdc1bd376dc0477b1386f96",
+  "provenance_status": "Owner-confirmed Module 1 generation and hydraulic simulation; independent regeneration not performed.",
+  "scope": "Synthetic currency units (SCU); ILS CSV headers are retained for compatibility.",
+  "reference_run_date": "2026-11-27"
+}

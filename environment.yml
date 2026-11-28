@@ -1,0 +1,27 @@
+# Full scientific workflow (environment specification, not a platform lockfile).
+name: operwas
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - networkx
+  - matplotlib>=3.6
+  - scipy
+  - openpyxl
+  - ipykernel
+  - nbformat
+  - nbconvert
+  - jupyterlab
+  - gdal
+  - rasterio
+  - geopandas
+  - shapely
+  - rtree
+  - xlrd
+  - pygeoprocessing
+  - pip
+  - pip:
+      - platypus-opt
+      - pyswmm

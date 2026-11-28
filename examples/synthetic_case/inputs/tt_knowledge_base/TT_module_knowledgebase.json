@@ -1,0 +1,3927 @@
+{
+  "technologies": {
+    "Semi_centralized_systems": {
+      "preliminary_level": {
+        "Start": {
+          "name": "Starting point",
+          "abbreviation": "Start",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 0.0,
+            "c2": 0.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0,
+            "l2": 0.0
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 0.0,
+            "m2": 0.0
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 0,
+            "Ease to upgrade": 0,
+            "Adaptability to varying flow": 0,
+            "Adaptability to varying quality": 0,
+            "Ease of O & M": 0,
+            "Ease of construction": 0,
+            "Ease of demonstration": 0
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 0
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 0,
+            "sludge production": 0
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 1,
+            "CrSc": 1,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "BScr": {
+          "name": "Bar Screen",
+          "abbreviation": "BScr",
+          "removal_efficiencies": {
+            "BOD": 0.02,
+            "COD": 0.01,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.02
+          },
+          "capital_cost_coefficients": {
+            "c1": 4044.137,
+            "c2": 0.512377
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.000108,
+            "l2": 0.516602
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 460.01,
+            "m2": 0.487562
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 3,
+            "Adaptability to varying quality": 3,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 3
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 3,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 3
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 1,
+            "GrCh": 1,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 1,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 1,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 1,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "CrSc": {
+          "name": "Coarse Screen",
+          "abbreviation": "CrSc",
+          "removal_efficiencies": {
+            "BOD": 0.04,
+            "COD": 0.02,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.05
+          },
+          "capital_cost_coefficients": {
+            "c1": 6400.85,
+            "c2": 0.5138
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.00014,
+            "l2": 0.357506
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 623.897,
+            "m2": 0.516725
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 1,
+            "Adaptability to varying quality": 1,
+            "Ease of O & M": 1,
+            "Ease of construction": 1,
+            "Ease of demonstration": 3
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 2,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 3
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 1,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "GrCh": {
+          "name": "Grit Chamber",
+          "abbreviation": "GrCh",
+          "removal_efficiencies": {
+            "BOD": 0.02,
+            "COD": 0.02,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.02
+          },
+          "capital_cost_coefficients": {
+            "c1": 9130.03,
+            "c2": 0.446445
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.000119,
+            "l2": 0.400943
+          },
+          "energy_requirement_coefficient": {
+            "e1": 4.135609,
+            "e2": 1.007629
+          },
+          "OM_coefficient": {
+            "m1": 900.323,
+            "m2": 0.443285
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 3,
+            "Ease of O & M": 1,
+            "Ease of construction": 1,
+            "Ease of demonstration": 3
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 3,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 3
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 1,
+            "SP_ana": 1,
+            "UASB": 1,
+            "No_sec": 0,
+            "ASs_clar": 1,
+            "ABR": 1,
+            "ARF": 1,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 1,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        }
+      },
+      "primary_level": {
+        "No_pri": {
+          "name": "No Primary",
+          "abbreviation": "No_pri",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 0.0,
+            "c2": 0.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0,
+            "l2": 0.0
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 0.0,
+            "m2": 0.0
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 0,
+            "Ease to upgrade": 0,
+            "Adaptability to varying flow": 0,
+            "Adaptability to varying quality": 0,
+            "Ease of O & M": 0,
+            "Ease of construction": 0,
+            "Ease of demonstration": 0
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 0
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 0,
+            "sludge production": 0
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 1,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "Sed_cg": {
+          "name": "Sedimentation with coagulation",
+          "abbreviation": "Sed_cg",
+          "removal_efficiencies": {
+            "BOD": 0.5,
+            "COD": 0.5,
+            "FC": 0.15,
+            "TN": 0.15,
+            "TP": 0.7,
+            "TSS": 0.7
+          },
+          "capital_cost_coefficients": {
+            "c1": 29051.72,
+            "c2": 0.468
+          },
+          "land_requirement_coefficient": {
+            "l1": 1.42e-06,
+            "l2": 1.018748
+          },
+          "energy_requirement_coefficient": {
+            "e1": 1.303594,
+            "e2": 0.998126
+          },
+          "OM_coefficient": {
+            "m1": 1562.384,
+            "m2": 0.518036
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 1,
+            "Ease of O & M": 2,
+            "Ease of construction": 2,
+            "Ease of demonstration": 3
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 2,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 1,
+            "ASs_clar": 1,
+            "ABR": 1,
+            "ARF": 1,
+            "CW_FSF": 1,
+            "CW_VSSF": 1,
+            "CW_HSsF": 1,
+            "MBR": 1,
+            "RBC": 1,
+            "SP_aero": 1,
+            "SP_fac": 1,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "SP_ana": {
+          "name": "Stabilisation pond_Anaerobic",
+          "abbreviation": "SP_ana",
+          "removal_efficiencies": {
+            "BOD": 0.65,
+            "COD": 0.58,
+            "FC": 0.5,
+            "TN": 0.48,
+            "TP": 0.07,
+            "TSS": 0.45
+          },
+          "capital_cost_coefficients": {
+            "c1": 301.345,
+            "c2": 0.8963
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.00031,
+            "l2": 1.000779
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 28.052,
+            "m2": 0.860822
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 1,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 3,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 1,
+            "CW_VSSF": 1,
+            "CW_HSsF": 1,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 1,
+            "SP_fac": 1,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 1,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "UASB": {
+          "name": "Upflow anaerobic sludge blanket reactor",
+          "abbreviation": "UASB",
+          "removal_efficiencies": {
+            "BOD": 0.675,
+            "COD": 0.625,
+            "FC": 0.9,
+            "TN": 0.6,
+            "TP": 0.35,
+            "TSS": 0.725
+          },
+          "capital_cost_coefficients": {
+            "c1": 494,
+            "c2": 0.2
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.00104,
+            "l2": 0.12
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.5,
+            "e2": 0.6
+          },
+          "OM_coefficient": {
+            "m1": 457,
+            "m2": 0.49
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 1,
+            "Ease of O & M": 2,
+            "Ease of construction": 2,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 2,
+            "sludge production": 2
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 1,
+            "ASs_clar": 1,
+            "ABR": 0,
+            "ARF": 1,
+            "CW_FSF": 1,
+            "CW_VSSF": 1,
+            "CW_HSsF": 1,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 1,
+            "TFs_sed": 1,
+            "No_ter": 0,
+            "CW_pol": 1,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        }
+      },
+      "secondary_level": {
+        "No_sec": {
+          "name": "No secondary",
+          "abbreviation": "No_sec",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 0.0,
+            "c2": 0.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0,
+            "l2": 0.0
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 0.0,
+            "m2": 0.0
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 0,
+            "Ease to upgrade": 0,
+            "Adaptability to varying flow": 0,
+            "Adaptability to varying quality": 0,
+            "Ease of O & M": 0,
+            "Ease of construction": 0,
+            "Ease of demonstration": 0
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 0
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 0,
+            "sludge production": 0
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "ASs_clar": {
+          "name": "Activated sludge with sec clarifier",
+          "abbreviation": "ASs_clar",
+          "removal_efficiencies": {
+            "BOD": 0.95,
+            "COD": 0.9,
+            "FC": 0.9,
+            "TN": 0.95,
+            "TP": 0.18,
+            "TSS": 0.96
+          },
+          "capital_cost_coefficients": {
+            "c1": 4859.582,
+            "c2": 0.75104
+          },
+          "land_requirement_coefficient": {
+            "l1": 1.91e-05,
+            "l2": 1.06568
+          },
+          "energy_requirement_coefficient": {
+            "e1": 91.67819,
+            "e2": 0.999984
+          },
+          "OM_coefficient": {
+            "m1": 8.541,
+            "m2": 1.204618
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 3,
+            "Adaptability to varying flow": 3,
+            "Adaptability to varying quality": 3,
+            "Ease of O & M": 2,
+            "Ease of construction": 2,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 3,
+            "Chemical demand": 1,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 2
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 2,
+            "sludge production": 3
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 1,
+            "CW_VSSF": 1,
+            "CW_HSsF": 1,
+            "MBR": 0,
+            "RBC": 1,
+            "SP_aero": 1,
+            "SP_fac": 1,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 1,
+            "MF": 1,
+            "RO": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 1,
+            "Oz": 1
+          }
+        },
+        "ABR": {
+          "name": "Anaerobic Baffled Reactor",
+          "abbreviation": "ABR",
+          "removal_efficiencies": {
+            "BOD": 0.8,
+            "COD": 0.775,
+            "FC": 0.8,
+            "TN": 0.65,
+            "TP": 0.35,
+            "TSS": 0.8
+          },
+          "capital_cost_coefficients": {
+            "c1": 324,
+            "c2": 1.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0001,
+            "l2": 0.9
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 2.0,
+            "m2": 1
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 2,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 3
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 1,
+            "CW_FSF": 1,
+            "CW_VSSF": 1,
+            "CW_HSsF": 1,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 1,
+            "TFs_sed": 1,
+            "No_ter": 1,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "ARF": {
+          "name": "Anaerobic Rock Filter",
+          "abbreviation": "ARF",
+          "removal_efficiencies": {
+            "BOD": 0.8,
+            "COD": 0.74,
+            "FC": 0.8,
+            "TN": 0.12,
+            "TP": 0.15,
+            "TSS": 0.8
+          },
+          "capital_cost_coefficients": {
+            "c1": 324,
+            "c2": 1.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0001,
+            "l2": 0.9
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 2.0,
+            "m2": 1
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 2,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 1,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 2
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 1,
+            "CW_VSSF": 1,
+            "CW_HSsF": 1,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 1,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "CW_FSF": {
+          "name": "Constructed wetland_Free surface flow",
+          "abbreviation": "CW_FSF",
+          "removal_efficiencies": {
+            "BOD": 0.8,
+            "COD": 0.61,
+            "FC": 0.0,
+            "TN": 0.31,
+            "TP": 0.26,
+            "TSS": 0.75
+          },
+          "capital_cost_coefficients": {
+            "c1": 9716.189,
+            "c2": 0.392608
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.002216,
+            "l2": 0.957868
+          },
+          "energy_requirement_coefficient": {
+            "e1": 36.678,
+            "e2": 0.999962
+          },
+          "OM_coefficient": {
+            "m1": 449.722,
+            "m2": 0.615594
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 2,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 1,
+            "CW_HSsF": 1,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 1,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "CW_VSSF": {
+          "name": "Constructed wetland_Vertical Sub-surface Flow",
+          "abbreviation": "CW_VSSF",
+          "removal_efficiencies": {
+            "BOD": 0.9,
+            "COD": 0.72,
+            "FC": 0.95,
+            "TN": 0.2,
+            "TP": 0.15,
+            "TSS": 0.9
+          },
+          "capital_cost_coefficients": {
+            "c1": 9716.189,
+            "c2": 0.392608
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.002216,
+            "l2": 0.957868
+          },
+          "energy_requirement_coefficient": {
+            "e1": 36.678,
+            "e2": 0.999962
+          },
+          "OM_coefficient": {
+            "m1": 449.722,
+            "m2": 0.615594
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 2,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 1,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 1,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "CW_HSsF": {
+          "name": "Constructed wetland_Horizontal Sub-surface Flow",
+          "abbreviation": "CW_HSsF",
+          "removal_efficiencies": {
+            "BOD": 0.8,
+            "COD": 0.72,
+            "FC": 0.95,
+            "TN": 0.33,
+            "TP": 0.48,
+            "TSS": 0.86
+          },
+          "capital_cost_coefficients": {
+            "c1": 9716.189,
+            "c2": 0.392608
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.002216,
+            "l2": 0.957868
+          },
+          "energy_requirement_coefficient": {
+            "e1": 36.678,
+            "e2": 0.999962
+          },
+          "OM_coefficient": {
+            "m1": 449.722,
+            "m2": 0.615594
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 1,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 1,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 2,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 2,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 1,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "MBR": {
+          "name": "Membrane bioreactor",
+          "abbreviation": "MBR",
+          "removal_efficiencies": {
+            "BOD": 0.92,
+            "COD": 0.8,
+            "FC": 0.85,
+            "TN": 0.4,
+            "TP": 0.7,
+            "TSS": 0.92
+          },
+          "capital_cost_coefficients": {
+            "c1": 8193.527,
+            "c2": 0.75
+          },
+          "land_requirement_coefficient": {
+            "l1": 7.5e-06,
+            "l2": 0.972166
+          },
+          "energy_requirement_coefficient": {
+            "e1": 219,
+            "e2": 1
+          },
+          "OM_coefficient": {
+            "m1": 1047.075,
+            "m2": 0.693806
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 3,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 3,
+            "Ease of O & M": 1,
+            "Ease of construction": 1,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 3,
+            "Chemical demand": 1.5,
+            "Odor generation": 2,
+            "Impact on ground water": 1,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 3,
+            "sludge production": 2
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 1,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 1,
+            "Oz": 0
+          }
+        },
+        "RBC": {
+          "name": "Rotating biological contactor",
+          "abbreviation": "RBC",
+          "removal_efficiencies": {
+            "BOD": 0.6,
+            "COD": 0.7,
+            "FC": 0.8,
+            "TN": 0.3,
+            "TP": 0.3,
+            "TSS": 0.6
+          },
+          "capital_cost_coefficients": {
+            "c1": 4565.97,
+            "c2": 0.7135
+          },
+          "land_requirement_coefficient": {
+            "l1": 2.09e-06,
+            "l2": 0.984624
+          },
+          "energy_requirement_coefficient": {
+            "e1": 55,
+            "e2": 1.0
+          },
+          "OM_coefficient": {
+            "m1": 34.076,
+            "m2": 0.839442
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 3,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 3,
+            "Ease of O & M": 2,
+            "Ease of construction": 2,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 3,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 2
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 3
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 1,
+            "MF": 1,
+            "RO": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 1,
+            "Oz": 1
+          }
+        },
+        "SP_aero": {
+          "name": "Stabilisation pond- Aerobic",
+          "abbreviation": "SP_aero",
+          "removal_efficiencies": {
+            "BOD": 0.6,
+            "COD": 0.4,
+            "FC": 0.15,
+            "TN": 0.45,
+            "TP": 0.4,
+            "TSS": 0.45
+          },
+          "capital_cost_coefficients": {
+            "c1": 1108.493,
+            "c2": 0.813302
+          },
+          "land_requirement_coefficient": {
+            "l1": 5.56e-05,
+            "l2": 1.365297
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 34.076,
+            "m2": 0.839442
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 1,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 3,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 1,
+            "MF": 1,
+            "RO": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "SP_fac": {
+          "name": "Stabilisation pond- Facultative",
+          "abbreviation": "SP_fac",
+          "removal_efficiencies": {
+            "BOD": 0.7,
+            "COD": 0.8,
+            "FC": 0.15,
+            "TN": 0.4,
+            "TP": 0.5,
+            "TSS": 0.7
+          },
+          "capital_cost_coefficients": {
+            "c1": 1050.282,
+            "c2": 0.844919
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.001703,
+            "l2": 0.903106
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 33.291,
+            "m2": 0.796592
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 1,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 3,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 1,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 1,
+            "MF": 1,
+            "RO": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "TFs_sed": {
+          "name": "Trickling Filter with secondary sedimentation",
+          "abbreviation": "TFs_sed",
+          "removal_efficiencies": {
+            "BOD": 0.7,
+            "COD": 0.8,
+            "FC": 0.8,
+            "TN": 0.3,
+            "TP": 0.3,
+            "TSS": 0.7
+          },
+          "capital_cost_coefficients": {
+            "c1": 5055.175,
+            "c2": 0.7361
+          },
+          "land_requirement_coefficient": {
+            "l1": 1.38e-05,
+            "l2": 0.98438
+          },
+          "energy_requirement_coefficient": {
+            "e1": 55,
+            "e2": 1.0
+          },
+          "OM_coefficient": {
+            "m1": 490.095,
+            "m2": 0.696239
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 2,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 2,
+            "Ease of construction": 2,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 2,
+            "Chemical demand": 1,
+            "Odor generation": 2,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 2,
+            "sludge production": 3
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 1,
+            "CW_pol": 1,
+            "MF": 1,
+            "RO": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 1,
+            "Oz": 1
+          }
+        }
+      },
+      "tertiary_level": {
+        "No_ter": {
+          "name": "No tertiary",
+          "abbreviation": "No_ter",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 0.0,
+            "c2": 0.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0,
+            "l2": 0.0
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 0.0,
+            "m2": 0.0
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 0,
+            "Ease to upgrade": 0,
+            "Adaptability to varying flow": 0,
+            "Adaptability to varying quality": 0,
+            "Ease of O & M": 0,
+            "Ease of construction": 0,
+            "Ease of demonstration": 0
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 0
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 0,
+            "sludge production": 0
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 1,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "CW_pol": {
+          "name": "Constructed wetland- polishing",
+          "abbreviation": "CW_pol",
+          "removal_efficiencies": {
+            "BOD": 0.8,
+            "COD": 0.72,
+            "FC": 0.95,
+            "TN": 0.33,
+            "TP": 0.48,
+            "TSS": 0.86
+          },
+          "capital_cost_coefficients": {
+            "c1": 9716.189,
+            "c2": 0.392608
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.002216,
+            "l2": 0.957868
+          },
+          "energy_requirement_coefficient": {
+            "e1": 36.678,
+            "e2": 0.999962
+          },
+          "OM_coefficient": {
+            "m1": 449.722,
+            "m2": 0.615594
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 2,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 1,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 1,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "MF": {
+          "name": "Micro-filtration",
+          "abbreviation": "MF",
+          "removal_efficiencies": {
+            "BOD": 0.75,
+            "COD": 0.7,
+            "FC": 0.93,
+            "TN": 0.1,
+            "TP": 0.1,
+            "TSS": 0.9
+          },
+          "capital_cost_coefficients": {
+            "c1": 5764.633,
+            "c2": 0.600001
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.000144,
+            "l2": 0.584242
+          },
+          "energy_requirement_coefficient": {
+            "e1": 91.28175,
+            "e2": 0.999957
+          },
+          "OM_coefficient": {
+            "m1": 15.008,
+            "m2": 1.072667
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 3,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 1,
+            "Ease of construction": 2,
+            "Ease of demonstration": 3
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 3,
+            "Chemical demand": 1,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 3,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 1,
+            "SP_mat": 0,
+            "No_dis": 1,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "RO": {
+          "name": "Reverse Osmosis",
+          "abbreviation": "RO",
+          "removal_efficiencies": {
+            "BOD": 0.35,
+            "COD": 0.7,
+            "FC": 0.95,
+            "TN": 0.4,
+            "TP": 0.9,
+            "TSS": 0.9
+          },
+          "capital_cost_coefficients": {
+            "c1": 1012.361,
+            "c2": 0.844997
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.000151,
+            "l2": 0.498218
+          },
+          "energy_requirement_coefficient": {
+            "e1": 365.0,
+            "e2": 1.0
+          },
+          "OM_coefficient": {
+            "m1": 9.753,
+            "m2": 1.095594
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 3,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 1,
+            "Ease of construction": 2,
+            "Ease of demonstration": 3
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 3,
+            "Chemical demand": 1,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 3,
+            "sludge production": 0
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 1,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 1,
+            "Oz": 1
+          }
+        },
+        "SP_mat": {
+          "name": "Stabilisation pond- Maturation",
+          "abbreviation": "SP_mat",
+          "removal_efficiencies": {
+            "BOD": 0.13,
+            "COD": 0.2,
+            "FC": 0.5,
+            "TN": 0.4,
+            "TP": 0.3,
+            "TSS": 0.25
+          },
+          "capital_cost_coefficients": {
+            "c1": 408.424,
+            "c2": 0.798678
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.00035,
+            "l2": 0.999307
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 26.887,
+            "m2": 0.842496
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 1
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 1,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 1,
+            "Cl": 1,
+            "ClO2": 1,
+            "UV": 0,
+            "Oz": 1
+          }
+        }
+      },
+      "disinfection_level": {
+        "No_dis": {
+          "name": "No disinfection",
+          "abbreviation": "No_dis",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 0.0,
+            "c2": 0.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0,
+            "l2": 0.0
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 0.0,
+            "m2": 0.0
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 0,
+            "Ease to upgrade": 0,
+            "Adaptability to varying flow": 0,
+            "Adaptability to varying quality": 0,
+            "Ease of O & M": 0,
+            "Ease of construction": 0,
+            "Ease of demonstration": 0
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 0
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 0,
+            "sludge production": 0
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "Cl": {
+          "name": "Chlorine gas",
+          "abbreviation": "Cl",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.95,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 4154.137,
+            "c2": 0.639202
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.004053,
+            "l2": 0.316981
+          },
+          "energy_requirement_coefficient": {
+            "e1": 18.28174,
+            "e2": 0.999787
+          },
+          "OM_coefficient": {
+            "m1": 652.346,
+            "m2": 0.566581
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 2,
+            "Adaptability to varying flow": 3,
+            "Adaptability to varying quality": 3,
+            "Ease of O & M": 2,
+            "Ease of construction": 1,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 3,
+            "Odor generation": 0,
+            "Impact on ground water": 1,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 3,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "ClO2": {
+          "name": "Chlorinedioxide",
+          "abbreviation": "ClO2",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.95,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 4154.137,
+            "c2": 0.639202
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.004053,
+            "l2": 0.316981
+          },
+          "energy_requirement_coefficient": {
+            "e1": 18.28174,
+            "e2": 0.999787
+          },
+          "OM_coefficient": {
+            "m1": 652.346,
+            "m2": 0.566581
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 2,
+            "Adaptability to varying flow": 3,
+            "Adaptability to varying quality": 3,
+            "Ease of O & M": 2,
+            "Ease of construction": 1,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 2,
+            "Odor generation": 1,
+            "Impact on ground water": 1,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 3,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        },
+        "UV": {
+          "name": "Ultraviolet",
+          "abbreviation": "UV",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.95,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 1946.311,
+            "c2": 0.739904
+          },
+          "land_requirement_coefficient": {
+            "l1": 2.72e-05,
+            "l2": 0.876243
+          },
+          "energy_requirement_coefficient": {
+            "e1": 87.6,
+            "e2": 1.0
+          },
+          "OM_coefficient": {
+            "m1": 0.657,
+            "m2": 1.149077
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 2,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 1,
+            "Ease of O & M": 1,
+            "Ease of construction": 1,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 3,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 3,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 1,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 1
+          }
+        },
+        "Oz": {
+          "name": "Ozone",
+          "abbreviation": "Oz",
+          "removal_efficiencies": {
+            "BOD": 0.15,
+            "COD": 0.15,
+            "FC": 0.95,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 2481.176,
+            "c2": 0.732601
+          },
+          "land_requirement_coefficient": {
+            "l1": 6.56e-05,
+            "l2": 0.495343
+          },
+          "energy_requirement_coefficient": {
+            "e1": 208.0859,
+            "e2": 0.999974
+          },
+          "OM_coefficient": {
+            "m1": 1.872,
+            "m2": 1.074854
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 3,
+            "Adaptability to varying flow": 3,
+            "Adaptability to varying quality": 3,
+            "Ease of O & M": 1,
+            "Ease of construction": 2,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 3,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 3,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "BScr": 0,
+            "CrSc": 0,
+            "GrCh": 0,
+            "No_pri": 0,
+            "Sed_cg": 0,
+            "SP_ana": 0,
+            "UASB": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "RBC": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "TFs_sed": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "MF": 0,
+            "RO": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "ClO2": 0,
+            "UV": 0,
+            "Oz": 0
+          }
+        }
+      }
+    },
+    "Decentralized_Systems": {
+      "preliminary_level": {
+        "Start": {
+          "name": "Starting point",
+          "abbreviation": "Start",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 0.0,
+            "c2": 0.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0,
+            "l2": 0.0
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 0.0,
+            "m2": 0.0
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 0,
+            "Ease to upgrade": 0,
+            "Adaptability to varying flow": 0,
+            "Adaptability to varying quality": 0,
+            "Ease of O & M": 0,
+            "Ease of construction": 0,
+            "Ease of demonstration": 0
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 0
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 0,
+            "sludge production": 0
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 1,
+            "SP_ana": 1,
+            "No_sec": 0,
+            "ABR": 1,
+            "ARF": 1,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        }
+      },
+      "primary_level": {
+        "No_pri": {
+          "name": "No Primary",
+          "abbreviation": "No_pri",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 0.0,
+            "c2": 0.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0,
+            "l2": 0.0
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 0.0,
+            "m2": 0.0
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 0,
+            "Ease to upgrade": 0,
+            "Adaptability to varying flow": 0,
+            "Adaptability to varying quality": 0,
+            "Ease of O & M": 0,
+            "Ease of construction": 0,
+            "Ease of demonstration": 0
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 0
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 0,
+            "sludge production": 0
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 1,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "ImT": {
+          "name": "Imhoff tank",
+          "abbreviation": "ImT",
+          "removal_efficiencies": {
+            "BOD": 0.375,
+            "COD": 0.375,
+            "FC": 0.93,
+            "TN": 0.3,
+            "TP": 0.35,
+            "TSS": 0.6
+          },
+          "capital_cost_coefficients": {
+            "c1": 444.67,
+            "c2": 0.6
+          },
+          "land_requirement_coefficient": {
+            "l1": 5e-05,
+            "l2": 0.9
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 53.53,
+            "m2": 0.11
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 1,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 3
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 2,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 3
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 1,
+            "ARF": 1,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 1,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 1,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "ST": {
+          "name": "Septic tanks",
+          "abbreviation": "ST",
+          "removal_efficiencies": {
+            "BOD": 0.325,
+            "COD": 0.35,
+            "FC": 0.83,
+            "TN": 0.3,
+            "TP": 0.35,
+            "TSS": 0.6
+          },
+          "capital_cost_coefficients": {
+            "c1": 444.67,
+            "c2": 0.6
+          },
+          "land_requirement_coefficient": {
+            "l1": 5e-05,
+            "l2": 0.9
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 53.53,
+            "m2": 0.11
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 1,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 3
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 2,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 3
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 1,
+            "ARF": 1,
+            "CW_FSF": 1,
+            "CW_VSSF": 0,
+            "CW_HSsF": 1,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "SP_ana": {
+          "name": "Stabilisation pond_Anaerobic",
+          "abbreviation": "SP_ana",
+          "removal_efficiencies": {
+            "BOD": 0.65,
+            "COD": 0.58,
+            "FC": 0.5,
+            "TN": 0.48,
+            "TP": 0.07,
+            "TSS": 0.45
+          },
+          "capital_cost_coefficients": {
+            "c1": 301.345,
+            "c2": 0.8963
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.00031,
+            "l2": 1.000779
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 28.052,
+            "m2": 0.860822
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 1,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 3,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 1,
+            "SP_fac": 1,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        }
+      },
+      "secondary_level": {
+        "No_sec": {
+          "name": "No secondary",
+          "abbreviation": "No_sec",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 0.888,
+            "c2": 0.896
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.888,
+            "l2": 0.88
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.5,
+            "e2": 0.6
+          },
+          "OM_coefficient": {
+            "m1": 1000,
+            "m2": 0.6
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 0,
+            "Ease to upgrade": 0,
+            "Adaptability to varying flow": 0,
+            "Adaptability to varying quality": 0,
+            "Ease of O & M": 0,
+            "Ease of construction": 0,
+            "Ease of demonstration": 0
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 0
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 0,
+            "sludge production": 0
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "ABR": {
+          "name": "Anaerobic Baffled Reactor",
+          "abbreviation": "ABR",
+          "removal_efficiencies": {
+            "BOD": 0.8,
+            "COD": 0.775,
+            "FC": 0.8,
+            "TN": 0.65,
+            "TP": 0.35,
+            "TSS": 0.8
+          },
+          "capital_cost_coefficients": {
+            "c1": 324,
+            "c2": 1.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0001,
+            "l2": 0.9
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 2.0,
+            "m2": 1
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 2,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 3
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 1,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 1,
+            "SP_fac": 1,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "ARF": {
+          "name": "Anaerobic Rock Filter",
+          "abbreviation": "ARF",
+          "removal_efficiencies": {
+            "BOD": 0.8,
+            "COD": 0.74,
+            "FC": 0.8,
+            "TN": 0.12,
+            "TP": 0.15,
+            "TSS": 0.8
+          },
+          "capital_cost_coefficients": {
+            "c1": 0.0,
+            "c2": 0.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0001,
+            "l2": 0.9
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 0.0,
+            "m2": 0.0
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 2,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 1,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 2
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 1,
+            "CW_VSSF": 1,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 1,
+            "SP_fac": 1,
+            "No_ter": 1,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 1,
+            "UV": 0
+          }
+        },
+        "CW_FSF": {
+          "name": "Constructed wetland_Free surface flow",
+          "abbreviation": "CW_FSF",
+          "removal_efficiencies": {
+            "BOD": 0.8,
+            "COD": 0.61,
+            "FC": 0.0,
+            "TN": 0.31,
+            "TP": 0.26,
+            "TSS": 0.75
+          },
+          "capital_cost_coefficients": {
+            "c1": 9716.189,
+            "c2": 0.392608
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.002216,
+            "l2": 0.957868
+          },
+          "energy_requirement_coefficient": {
+            "e1": 36.678,
+            "e2": 0.999962
+          },
+          "OM_coefficient": {
+            "m1": 449.722,
+            "m2": 0.615594
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 2,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 1,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "CW_VSSF": {
+          "name": "Constructed wetland_Vertical Sub-surface Flow",
+          "abbreviation": "CW_VSSF",
+          "removal_efficiencies": {
+            "BOD": 0.9,
+            "COD": 0.72,
+            "FC": 0.95,
+            "TN": 0.2,
+            "TP": 0.15,
+            "TSS": 0.9
+          },
+          "capital_cost_coefficients": {
+            "c1": 9716.189,
+            "c2": 0.392608
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.002216,
+            "l2": 0.957868
+          },
+          "energy_requirement_coefficient": {
+            "e1": 36.678,
+            "e2": 0.999962
+          },
+          "OM_coefficient": {
+            "m1": 449.722,
+            "m2": 0.615594
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 2,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 1,
+            "CW_pol": 1,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 1,
+            "UV": 0
+          }
+        },
+        "CW_HSsF": {
+          "name": "Constructed wetland_Horizontal Sub-surface Flow",
+          "abbreviation": "CW_HSsF",
+          "removal_efficiencies": {
+            "BOD": 0.8,
+            "COD": 0.72,
+            "FC": 0.95,
+            "TN": 0.33,
+            "TP": 0.48,
+            "TSS": 0.86
+          },
+          "capital_cost_coefficients": {
+            "c1": 9716.189,
+            "c2": 0.392608
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.002216,
+            "l2": 0.957868
+          },
+          "energy_requirement_coefficient": {
+            "e1": 36.678,
+            "e2": 0.999962
+          },
+          "OM_coefficient": {
+            "m1": 449.722,
+            "m2": 0.615594
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 1,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 1,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 2,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 2,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 1,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "MBR": {
+          "name": "Membrane bioreactor",
+          "abbreviation": "MBR",
+          "removal_efficiencies": {
+            "BOD": 0.92,
+            "COD": 0.8,
+            "FC": 0.85,
+            "TN": 0.4,
+            "TP": 0.7,
+            "TSS": 0.92
+          },
+          "capital_cost_coefficients": {
+            "c1": 8193.527,
+            "c2": 0.75
+          },
+          "land_requirement_coefficient": {
+            "l1": 7.5e-06,
+            "l2": 0.972166
+          },
+          "energy_requirement_coefficient": {
+            "e1": 219,
+            "e2": 1
+          },
+          "OM_coefficient": {
+            "m1": 1047.075,
+            "m2": 0.693806
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 3,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 3,
+            "Ease of O & M": 1,
+            "Ease of construction": 1,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 3,
+            "Chemical demand": 1.5,
+            "Odor generation": 2,
+            "Impact on ground water": 1,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 3,
+            "sludge production": 2
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 1,
+            "CW_pol": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 1,
+            "UV": 0
+          }
+        },
+        "SP_aero": {
+          "name": "Stabilisation pond- Aerobic",
+          "abbreviation": "SP_aero",
+          "removal_efficiencies": {
+            "BOD": 0.6,
+            "COD": 0.4,
+            "FC": 0.15,
+            "TN": 0.45,
+            "TP": 0.4,
+            "TSS": 0.45
+          },
+          "capital_cost_coefficients": {
+            "c1": 1108.493,
+            "c2": 0.813302
+          },
+          "land_requirement_coefficient": {
+            "l1": 5.56e-05,
+            "l2": 1.365297
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 34.076,
+            "m2": 0.839442
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 1,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 3,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "SP_fac": {
+          "name": "Stabilisation pond- Facultative",
+          "abbreviation": "SP_fac",
+          "removal_efficiencies": {
+            "BOD": 0.7,
+            "COD": 0.8,
+            "FC": 0.15,
+            "TN": 0.4,
+            "TP": 0.5,
+            "TSS": 0.7
+          },
+          "capital_cost_coefficients": {
+            "c1": 1050.282,
+            "c2": 0.844919
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.001703,
+            "l2": 0.903106
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 33.291,
+            "m2": 0.796592
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 1,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 3,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 1,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 1,
+            "SP_fac": 0,
+            "No_ter": 1,
+            "CW_pol": 0,
+            "SP_mat": 1,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        }
+      },
+      "tertiary_level": {
+        "No_ter": {
+          "name": "No tertiary",
+          "abbreviation": "No_ter",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 0.0,
+            "c2": 0.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0,
+            "l2": 0.0
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 0.0,
+            "m2": 0.0
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 0,
+            "Ease to upgrade": 0,
+            "Adaptability to varying flow": 0,
+            "Adaptability to varying quality": 0,
+            "Ease of O & M": 0,
+            "Ease of construction": 0,
+            "Ease of demonstration": 0
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 0
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 0,
+            "sludge production": 0
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 1,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "CW_pol": {
+          "name": "Constructed wetland- polishing",
+          "abbreviation": "CW_pol",
+          "removal_efficiencies": {
+            "BOD": 0.8,
+            "COD": 0.72,
+            "FC": 0.95,
+            "TN": 0.33,
+            "TP": 0.48,
+            "TSS": 0.86
+          },
+          "capital_cost_coefficients": {
+            "c1": 9716.189,
+            "c2": 0.392608
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.002216,
+            "l2": 0.957868
+          },
+          "energy_requirement_coefficient": {
+            "e1": 36.678,
+            "e2": 0.999962
+          },
+          "OM_coefficient": {
+            "m1": 449.722,
+            "m2": 0.615594
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 2,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "SP_mat": {
+          "name": "Stabilisation pond- Maturation",
+          "abbreviation": "SP_mat",
+          "removal_efficiencies": {
+            "BOD": 0.13,
+            "COD": 0.2,
+            "FC": 0.5,
+            "TN": 0.4,
+            "TP": 0.3,
+            "TSS": 0.25
+          },
+          "capital_cost_coefficients": {
+            "c1": 408.424,
+            "c2": 0.798678
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.00035,
+            "l2": 0.999307
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 0.0
+          },
+          "OM_coefficient": {
+            "m1": 26.887,
+            "m2": 0.842496
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 2,
+            "Ease to upgrade": 1,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 2,
+            "Ease of O & M": 3,
+            "Ease of construction": 3,
+            "Ease of demonstration": 1
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 0,
+            "Odor generation": 1,
+            "Impact on ground water": 0,
+            "Land requirement": 3
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 1,
+            "Cl": 1,
+            "UV": 0
+          }
+        }
+      },
+      "disinfection_level": {
+        "No_dis": {
+          "name": "No disinfection",
+          "abbreviation": "No_dis",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.0,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 0.0,
+            "c2": 0.0
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.0,
+            "l2": 0.05
+          },
+          "energy_requirement_coefficient": {
+            "e1": 0.0,
+            "e2": 1.2
+          },
+          "OM_coefficient": {
+            "m1": 0.0,
+            "m2": 0.0
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 0,
+            "Ease to upgrade": 0,
+            "Adaptability to varying flow": 0,
+            "Adaptability to varying quality": 0,
+            "Ease of O & M": 0,
+            "Ease of construction": 0,
+            "Ease of demonstration": 0
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 0,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 0
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 0,
+            "sludge production": 0
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "No_pri": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ASs_clar": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "Cl": {
+          "name": "Chlorine gas",
+          "abbreviation": "Cl",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.95,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 4154.137,
+            "c2": 0.639202
+          },
+          "land_requirement_coefficient": {
+            "l1": 0.004053,
+            "l2": 0.316981
+          },
+          "energy_requirement_coefficient": {
+            "e1": 18.28174,
+            "e2": 0.999787
+          },
+          "OM_coefficient": {
+            "m1": 652.346,
+            "m2": 0.566581
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 2,
+            "Adaptability to varying flow": 3,
+            "Adaptability to varying quality": 3,
+            "Ease of O & M": 2,
+            "Ease of construction": 1,
+            "Ease of demonstration": 3
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 1,
+            "Chemical demand": 3,
+            "Odor generation": 0,
+            "Impact on ground water": 1,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 3,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        },
+        "UV": {
+          "name": "Ultraviolet",
+          "abbreviation": "UV",
+          "removal_efficiencies": {
+            "BOD": 0.0,
+            "COD": 0.0,
+            "FC": 0.95,
+            "TN": 0.0,
+            "TP": 0.0,
+            "TSS": 0.0
+          },
+          "capital_cost_coefficients": {
+            "c1": 1946.311,
+            "c2": 0.739904
+          },
+          "land_requirement_coefficient": {
+            "l1": 2.72e-05,
+            "l2": 0.876243
+          },
+          "energy_requirement_coefficient": {
+            "e1": 87.6,
+            "e2": 1.0
+          },
+          "OM_coefficient": {
+            "m1": 0.657,
+            "m2": 1.149077
+          },
+          "Technical_evaluation_scores": {
+            "Reliability": 3,
+            "Ease to upgrade": 2,
+            "Adaptability to varying flow": 2,
+            "Adaptability to varying quality": 1,
+            "Ease of O & M": 1,
+            "Ease of construction": 1,
+            "Ease of demonstration": 2
+          },
+          "Environmental_evaluation_scores": {
+            "Power demand": 3,
+            "Chemical demand": 0,
+            "Odor generation": 0,
+            "Impact on ground water": 0,
+            "Land requirement": 1
+          },
+          "Economic_evaluation_scores": {
+            "Cost of treatment": 3,
+            "sludge production": 1
+          },
+          "assembly_rule": {
+            "Start": 0,
+            "ImT": 0,
+            "ST": 0,
+            "SP_ana": 0,
+            "No_sec": 0,
+            "ABR": 0,
+            "ARF": 0,
+            "CW_FSF": 0,
+            "CW_VSSF": 0,
+            "CW_HSsF": 0,
+            "MBR": 0,
+            "SP_aero": 0,
+            "SP_fac": 0,
+            "No_ter": 0,
+            "CW_pol": 0,
+            "SP_mat": 0,
+            "No_dis": 0,
+            "Cl": 0,
+            "UV": 0
+          }
+        }
+      }
+    }
+  },
+  "pollutants": {
+    "BOD": {
+      "name": "Biological Oxygen Demand_5",
+      "c_inf": 196,
+      "unit": "mg/l"
+    },
+    "COD": {
+      "name": "Chemical Oxygen Demand",
+      "c_inf": 465,
+      "unit": "mg/l"
+    },
+    "FC": {
+      "name": "Faecal coliform",
+      "c_inf": 1000000,
+      "unit": "fcu/100mg"
+    },
+    "TN": {
+      "name": "Total Nitrogen",
+      "c_inf": 45,
+      "unit": "mg/l"
+    },
+    "TP": {
+      "name": "Total Phosphorous",
+      "c_inf": 2.1,
+      "unit": "mg/l"
+    },
+    "TSS": {
+      "name": "Total suspended solids",
+      "c_inf": 300,
+      "unit": "mg/l"
+    }
+  },
+  "reuse": {
+    "Agricultural reuse standard": {
+      "BOD": {
+        "c_eff": 20,
+        "unit": "mg/l"
+      },
+      "COD": {
+        "c_eff": 50,
+        "unit": "mg/l"
+      },
+      "FC": {
+        "c_eff": 200,
+        "unit": "fcu/100mg"
+      },
+      "TN": {
+        "c_eff": 20,
+        "unit": "mg/l"
+      },
+      "TP": {
+        "c_eff": 30,
+        "unit": "mg/l"
+      },
+      "TSS": {
+        "c_eff": 30,
+        "unit": "mg/l"
+      }
+    },
+    "Urban reuse standard": {
+      "BOD": {
+        "c_eff": 20,
+        "unit": "mg/l"
+      },
+      "COD": {
+        "c_eff": 50,
+        "unit": "mg/l"
+      },
+      "FC": {
+        "c_eff": 1000,
+        "unit": "fcu/100mg"
+      },
+      "TN": {
+        "c_eff": 20,
+        "unit": "mg/l"
+      },
+      "TP": {
+        "c_eff": 30,
+        "unit": "mg/l"
+      },
+      "TSS": {
+        "c_eff": 30,
+        "unit": "mg/l"
+      }
+    },
+    "Environmental discharge standard": {
+      "BOD": {
+        "c_eff": 40,
+        "unit": "mg/l"
+      },
+      "COD": {
+        "c_eff": 200,
+        "unit": "mg/l"
+      },
+      "FC": {
+        "c_eff": 1000,
+        "unit": "fcu/100mg"
+      },
+      "TN": {
+        "c_eff": 90,
+        "unit": "mg/l"
+      },
+      "TP": {
+        "c_eff": 5,
+        "unit": "mg/l"
+      },
+      "TSS": {
+        "c_eff": 50,
+        "unit": "mg/l"
+      }
+    }
+  },
+  "cost data": {
+    "Present Value": {
+      "n": 20,
+      "i": 0.0765
+    },
+    "Exchange rate": 4.494,
+    "Unit land cost": 100,
+    "Unit Energy cost": 0.595
+  }
+}

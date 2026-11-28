@@ -1,5 +1,5 @@
 # Operwas
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24635607.svg)](https://doi.org/10.5281/zenodo.24635607)
 **OPtimisation, Exploration, and Research of regional WAStewater treatment locations**
 
 Operwas is a GIS-based research tool for exploring regional, decentralised wastewater collection, treatment and treated-water reuse alternatives. It searches combinations of candidate treatment plants (TPs) and, when enabled, pumping stations (PSs) and their destinations. Gravity drainage and feasible pumped connections define the candidate network. A multiobjective NSGA-II search maximises (1) the fraction of catchment population served by TPs and (2) the ratio of discounted benefits to discounted costs (B/C). The observed Pareto front represents non-dominated alternatives among evaluated solutions, not proof of global optimality. The compromise is the front point nearest the ideal after within-front objective range normalisation; it is not a stakeholder preference or an engineering recommendation.

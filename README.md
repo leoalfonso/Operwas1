@@ -6,7 +6,7 @@ Operwas is a GIS-based research tool for exploring regional, decentralised waste
 
 ## Authors and research contributions
 
-Operwas is a collaboratively developed research software platform resulting from several years of methodological research, software development and integration. Its origins lie in the KidronNar project, which provided the foundation for the initial GIS-based wastewater management optimisation framework. The software builds on master's research conducted at IHE Delft Institute for Water Education (the Netherlands) and the University of Naples Federico II (Italy).
+Operwas is a collaboratively developed research software platform resulting from several years of methodological research, software development and integration. Its origins lie in the KidronNar project, which provided the foundation for the initial GIS-based wastewater management optimisation framework. The software builds on master's research conducted at [IHE Delft Institute for Water Education](https://www.un-ihe.org/) (the Netherlands).
 
 The authors of Operwas, in author order, and their principal contributions are:
 
